@@ -2,6 +2,8 @@ import Item from "./Item";
 import Divider from "./Divider";
 
 function ItemList() {
+  const totalItems = 3;
+
   return (
     <>
       <section>
@@ -14,7 +16,8 @@ function ItemList() {
         <Item title="The Dark Knight" genre="Superhero" />
       </section>
 
-      <p>Total Movies: 3</p>
+      <p>Total Movies: {totalItems}</p>
+      <p>Total Tickets: {totalItems * 5}</p>
     </>
   );
 }

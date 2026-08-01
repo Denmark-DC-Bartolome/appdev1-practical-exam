@@ -5,6 +5,7 @@ function Header() {
     <header>
       <h1>{APP_NAME}</h1>
       <p>Created by {AUTHOR}</p>
+      <p>Date: {new Date().toLocaleDateString()}</p>
     </header>
   );
 }
