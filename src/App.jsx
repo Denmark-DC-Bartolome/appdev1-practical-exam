@@ -1,11 +1,11 @@
-import Header from "./components/Header";
-import ItemList from "./components/ItemList";
-import Footer from "./components/Footer";
+import PageHeader from "./components/layout/Header";
+import ItemList from "./components/items/ItemList";
+import Footer from "./components/layout/Footer";
 
 function App() {
   return (
     <main>
-      <Header />
+      <PageHeader />
       <ItemList />
       <Footer />
     </main>
